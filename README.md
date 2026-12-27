@@ -5,7 +5,6 @@
 </p>
 
 <p align="center">
-  <img alt="Validate" src="https://github.com/plank-bbbl/muse-invite-codes/actions/workflows/validate.yml/badge.svg">
   <img alt="License" src="https://img.shields.io/badge/license-MIT-blue.svg">
 </p>
 
@@ -46,9 +45,9 @@
 - 只改 `codes.json`，一个 PR 只加自己的码，不要改动或删除别人的记录
   （删自己的码可以单独提 PR 删除自己那条）。
 
-校验由 GitHub Actions 自动跑（[`scripts/validate.py`](scripts/validate.py)）：
-JSON 合法、字段齐全、格式正确、码不重复、每人不超过 3 个。
-校验不过 PR 会红叉，改好再推。
+校验脚本 [`scripts/validate.py`](scripts/validate.py)：JSON 合法、字段齐全、
+格式正确、码不重复、每人不超过 3 个。提 PR 前可本地跑
+`python3 scripts/validate.py` 自查；站长合并前也会跑一遍。
 
 ## 举报失效码
 
